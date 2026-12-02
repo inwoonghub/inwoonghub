@@ -16,6 +16,10 @@
   <img src="https://img.shields.io/badge/특허_출원-2건-d29922?style=for-the-badge" />
 </p>
 
+<p align="center">
+  <a href="mailto:jiw4281@naver.com"><img src="https://img.shields.io/badge/jiw4281@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" /></a>
+</p>
+
 <br/>
 
 ## 🙋‍♂️ About Me
