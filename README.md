@@ -60,11 +60,7 @@
 <img src="assets/activity.svg" width="100%" alt="Activity" />
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=inwoonghub&theme=tokyonight" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=inwoonghub&hide_border=true&background=0B0F1A&ring=FFB627&fire=FFB627&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFB627&sideLabels=8FA3D9&dates=5C6FA8&stroke=1B2650" />
-</p>
-<p align="center">
-  <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=inwoonghub&theme=tokyonight" />
+  <img width="100%" src="https://streak-stats.demolab.com?user=inwoonghub&hide_border=true&card_width=900&background=0B0F1A&ring=FFB627&fire=FFB627&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFB627&sideLabels=8FA3D9&dates=5C6FA8&stroke=1B2650" />
 </p>
 
 <br/>
