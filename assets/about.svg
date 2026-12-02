@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">
+<style>.t{font-family:"JetBrains Mono","Fira Code",Consolas,monospace}</style>
+<rect width="1200" height="64" rx="12" fill="#0B0F1A"/>
+<rect x="24" y="18" width="12" height="12" rx="2" fill="#FFD25A"/>
+<rect x="38" y="18" width="12" height="12" rx="2" fill="#FFB627"/>
+<rect x="24" y="32" width="12" height="12" rx="2" fill="#FFB627"/>
+<rect x="38" y="32" width="12" height="12" rx="2" fill="#E8893C"/>
+<text x="70" y="40" class="t" fill="#5C6FA8" font-size="16">01</text>
+<text x="104" y="41" class="t" fill="#FFFFFF" font-size="22" font-weight="700" letter-spacing="3">ABOUT</text>
+<rect x="1162" y="14" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="1162" y="34" width="14" height="14" rx="2" fill="#24336B"/>
+<rect x="1122" y="14" width="14" height="14" rx="2" fill="#24336B"/>
+<rect x="1082" y="14" width="14" height="14" rx="2" fill="#2E4488"/>
+<rect x="1082" y="34" width="14" height="14" rx="2" fill="#2E4488"/>
+<rect x="1062" y="14" width="14" height="14" rx="2" fill="#2E4488"/>
+<rect x="1042" y="34" width="14" height="14" rx="2" fill="#24336B"/>
+<rect x="1022" y="14" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="1002" y="14" width="14" height="14" rx="2" fill="#2E4488"/>
+<rect x="982" y="14" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="982" y="34" width="14" height="14" rx="2" fill="#2E4488"/>
+<rect x="962" y="14" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="962" y="34" width="14" height="14" rx="2" fill="#24336B"/>
+<rect x="942" y="14" width="14" height="14" rx="2" fill="#151D3D"/>
+<rect x="942" y="34" width="14" height="14" rx="2" fill="#2E4488"/>
+<rect x="922" y="14" width="14" height="14" rx="2" fill="#24336B"/>
+<rect x="902" y="14" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="882" y="14" width="14" height="14" rx="2" fill="#3651A0"/>
+<rect x="882" y="34" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="862" y="14" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="782" y="14" width="14" height="14" rx="2" fill="#151D3D"/>
+<rect x="762" y="34" width="14" height="14" rx="2" fill="#24336B"/>
+<rect x="742" y="14" width="14" height="14" rx="2" fill="#3651A0"/>
+<rect x="682" y="14" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="642" y="34" width="14" height="14" rx="2" fill="#1B2650"/>
+<rect x="562" y="34" width="14" height="14" rx="2" fill="#1B2650"/>
+</svg>
