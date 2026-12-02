@@ -132,14 +132,14 @@ OCR 전처리 · 레이아웃 분석 · 한국어 키워드 추출<br/>
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=inwoonghub&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inwoonghub&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=inwoonghub&theme=tokyonight" />
+</p>
+<p align="center">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=inwoonghub&theme=tokyonight" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=inwoonghub&theme=tokyonight" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=inwoonghub&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=inwoonghub&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 <!-- Footer -->
